@@ -11,6 +11,16 @@ Arbeiten und Verwenden von MS SQL Server:
 Nach der erfolgreichen Installation, ist das **Hauptwerkzeug** für das Arbeiten mit dem SQL Server, das Miscrosoft SQL Server Management Studio.
 Beim Starten des Studios wird nach der Verbindung gefragt. Wählt SQL Server Authentifizierung und meldet euch als 'sa' an (Passwort habt ihr bei der Installation festgelegt)
 
+Auf der linken Seite im Studion befindet sich der Objektexplorer.
+
+**relevante Regiser für uns:**
+
+Datenbanken: befinden sich bisher nur Systemdatenbanken, das Einbinden 2 Testdatenbanken mit Daten wird später erläutert.
+Sicherheit: Festlegen von Rollen und Berechtigungen
+SQL Server-Agent: Der Dienst ist nach der Installation dektiviert --> Dienst aktivieren
+doppel klicken auf Auftragsaktivitätsmonitor: Übersicht bestehender Aufträge und die Möglichkeit neue Aufträge anzulegen.
+
+
 
 
 
