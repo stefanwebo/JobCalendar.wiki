@@ -19,6 +19,8 @@ Datenbanken: befinden sich bisher nur Systemdatenbanken, das Einbinden 2 Testdat
 ***
 
 Sicherheit: Festlegen von Rollen und Berechtigungen
+
+***
 SQL Server-Agent: Der Dienst ist nach der Installation dektiviert --> Dienst aktivieren
 doppel klicken auf Auftragsaktivitätsmonitor: Übersicht bestehender Aufträge und die Möglichkeit neue Aufträge anzulegen.
 
