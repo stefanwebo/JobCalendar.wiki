@@ -14,7 +14,7 @@ Beim Starten des Studios wird nach der Verbindung gefragt. Wählt SQL Server Aut
 Auf der linken Seite im Studion befindet sich der Objektexplorer.
 
 **relevante Register für uns:**
-
+***
 Datenbanken: befinden sich bisher nur Systemdatenbanken, das Einbinden 2 Testdatenbanken mit Daten wird später erläutert.
 ***
 
@@ -23,6 +23,7 @@ Sicherheit: Festlegen von Rollen und Berechtigungen
 ***
 SQL Server-Agent: Der Dienst ist nach der Installation dektiviert --> Dienst aktivieren
 doppel klicken auf Auftragsaktivitätsmonitor: Übersicht bestehender Aufträge und die Möglichkeit neue Aufträge anzulegen.
+***
 
 
 
