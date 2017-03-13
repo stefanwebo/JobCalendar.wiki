@@ -8,7 +8,7 @@ Bei der Frage der Authentifizierung, beide Varianten wählen: Windowsauthentifiz
 
 Arbeiten und Verwenden von MS SQL Server:
 
-Nach der erfolgreichen Installation, ist das **Hauptwerkzeug **für das Arbeiten mit dem SQL Server, das Miscrosoft SQL Server Management Studio.
+Nach der erfolgreichen Installation, ist das **Hauptwerkzeug** für das Arbeiten mit dem SQL Server, das Miscrosoft SQL Server Management Studio.
 Beim Starten des Studios wird nach der Verbindung gefragt. Wählt SQL Server Authentifizierung und meldet euch als 'sa' an (Passwort habt ihr bei der Installation festgelegt)
 
 
