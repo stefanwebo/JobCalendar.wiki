@@ -13,7 +13,7 @@ Beim Starten des Studios wird nach der Verbindung gefragt. Wählt SQL Server Aut
 
 Auf der linken Seite im Studion befindet sich der Objektexplorer.
 
-**relevante Regiser für uns:**
+**relevante Register für uns:**
 
 Datenbanken: befinden sich bisher nur Systemdatenbanken, das Einbinden 2 Testdatenbanken mit Daten wird später erläutert.
 Sicherheit: Festlegen von Rollen und Berechtigungen
