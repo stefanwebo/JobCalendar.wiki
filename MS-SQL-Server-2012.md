@@ -21,11 +21,27 @@ Datenbanken: befinden sich bisher nur Systemdatenbanken, das Einbinden 2 Testdat
 Sicherheit: Festlegen von Rollen und Berechtigungen
 
 ***
-SQL Server-Agent: Der Dienst ist nach der Installation dektiviert --> Dienst aktivieren
+SQL Server-Agent: Der Dienst ist nach der Installation deaktiviert --> Dienst aktivieren!
 doppel klicken auf Auftragsaktivitätsmonitor: Übersicht bestehender Aufträge und die Möglichkeit neue Aufträge anzulegen.
 ***
 
+Testdatenbanken:
 
+MS bietet für MS SQL Server 2000/2005 zwei Datenbanken an: **Northwind** und *pubs*
 
+Download unter: 
 
+https://www.microsoft.com/en-us/download/details.aspx?id=23654
+Nach dem Ausführen der msi-Datei liegen die Datenbankdateien unter **C:\SQL Server 2000 Sample Databases**
+***
+Die Datenbankdateien helfen uns so aber nicht weiter (lassen sich nicht "einhängen"), allerdings werden 2 Skripte mitgeliefert:
+
+instnwnd.sql
+instpubs.sql
+***
+Es handelt sich um sogenannte Create-Skripte. Wählt eine aus und legt sie per Drag & Drop in die Mitte (rechts vom Objektexplorer) des Studios (wenn noch keine neue Abfrage erzeugt ist die Fläche blau)
+
+Führt das Skript aus. Es werden Fehlermeldungen kommen, die aber nicht relevant sind (es werden veraltete Prozeduren von SQL Server 2000 ausgeführt).
+
+Nach der Ausführung im Objektexplorer rechtsklicken auf Datenbanken und aktualisieren. Nun sollte eine neue DB angezeigt werden, die Tabellen beinhalten.
 
