@@ -4,10 +4,13 @@ https://e5.onthehub.com/WebStore/OfferingsOfMajorVersionList.aspx?pmv=1db8b5dc-f
 
 Installationshinweise:
 
-Bei der Frage der Authentifizierung, beide Varianten wählen: Windowsauthentifizierung und SQL Server Authentifizierung.
+Bei der Frage der Authentifizierung, beide Varianten wählen: Windowsauthentifizierung und SQL Server Authentifizierung (gebt Passwort an für user 'sa').
 
 Arbeiten und Verwenden von MS SQL Server:
 
-Nach der erfolgreichen Installation, ist das Hauptwerkzeug für das Arbeiten mit dem SQL Server, das Miscrosoft SQL Server Management Studio
+Nach der erfolgreichen Installation, ist das **Hauptwerkzeug **für das Arbeiten mit dem SQL Server, das Miscrosoft SQL Server Management Studio.
+Beim Starten des Studios wird nach der Verbindung gefragt. Wählt SQL Server Authentifizierung und meldet euch als 'sa' an (Passwort habt ihr bei der Installation festgelegt)
+
+
 
 
