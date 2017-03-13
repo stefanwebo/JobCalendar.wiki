@@ -11,7 +11,7 @@ Arbeiten und Verwenden von MS SQL Server:
 Nach der erfolgreichen Installation, ist das **Hauptwerkzeug** für das Arbeiten mit dem SQL Server, das Miscrosoft SQL Server Management Studio.
 Beim Starten des Studios wird nach der Verbindung gefragt. Wählt SQL Server Authentifizierung und meldet euch als 'sa' an (Passwort habt ihr bei der Installation festgelegt)
 
-Auf der linken Seite im Studion befindet sich der Objektexplorer.
+Auf der linken Seite im Studio befindet sich der Objektexplorer.
 
 **relevante Register für uns:**
 ***
@@ -44,4 +44,6 @@ Es handelt sich um sogenannte Create-Skripte. Wählt eine aus und legt sie per D
 Führt das Skript aus. Es werden Fehlermeldungen kommen, die aber nicht relevant sind (es werden veraltete Prozeduren von SQL Server 2000 ausgeführt).
 
 Nach der Ausführung im Objektexplorer rechtsklicken auf Datenbanken und aktualisieren. Nun sollte eine neue DB angezeigt werden, die Tabellen beinhalten.
+
+Verfahrt nun genauso mit der 2. Datei
 
