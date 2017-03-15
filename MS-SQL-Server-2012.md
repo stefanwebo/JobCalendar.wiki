@@ -46,4 +46,9 @@ Führt das Skript aus. Es werden Fehlermeldungen kommen, die aber nicht relevant
 Nach der Ausführung im Objektexplorer rechtsklicken auf Datenbanken und aktualisieren. Nun sollte eine neue DB angezeigt werden, die Tabellen beinhalten.
 
 Verfahrt nun genauso mit der 2. Datei
+***
+Damit der SQL Server vom JDBC Treiber abgefragt werden kann, muss der SQL Server Browser gestartet sein. Das ist er in der Standard-Einstellung nicht.
+- SQL Server Konfigurations Manager als Admin ausführen
+- SQL Server Browser => rechtsclick => Eigenschaften => Dienst => Startmodus => Automatisch
+- SQL Server Browser => rechtsclick => starten
 
